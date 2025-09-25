@@ -1,13 +1,13 @@
-import { Component, EventEmitter, inject, Input, OnInit, Output } from '@angular/core';
-import { CommonModule } from '@angular/common';
+import { Component, inject, Input } from '@angular/core';
+// import { CommonModule } from '@angular/common';
 import { Todo } from '../../Todo';
-import { FormsModule } from '@angular/forms';
+// import { FormsModule } from '@angular/forms';
 import { TodosService } from '../../app.service';
 
 @Component({
   selector: 'TodoItemComponent',
-  standalone: true,
-  imports: [CommonModule, FormsModule],
+  standalone: false,
+  // imports: [CommonModule, FormsModule],
   templateUrl: './todo-item.component.html',
   styleUrl: './todo-item.component.css'
 })

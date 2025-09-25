@@ -1,10 +1,11 @@
 import { Component, inject } from '@angular/core';
-import { FormsModule } from '@angular/forms';
+// import { FormsModule } from '@angular/forms';
 import { TodosService } from '../../app.service';
 
 @Component({
   selector: 'AddTodoComponent',
-  imports: [FormsModule],
+  // imports: [FormsModule],
+  standalone: false,
   templateUrl: './add-todo.component.html',
   styleUrl: './add-todo.component.css'
 })
