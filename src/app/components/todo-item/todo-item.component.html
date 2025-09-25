@@ -1,0 +1,11 @@
+<div class="me-3">
+  <input [ngClass]="{'bg-success border-success': !todo.active}" type="checkbox" class="form-check-input" [ngModel]="!todo.active" (ngModelChange)="onToggle(todo)" />
+</div>
+<div class="flex-grow-1">
+  <h5 class="mb-1" [ngClass]="{'break-text': !todo.active}" >{{ todo.title }} - {{ todo.sno }}</h5>
+  <p class="mb-0 text-muted"  [ngClass]="{'break-text': !todo.active}" >{{ todo.desc }}</p>
+  <span class="badge bg-primary ms-2 text-white text-uppercase" [ngClass]="{'bg-success': !todo.active, 'bg-danger': todo.active}">{{ todo.active ? 'Pending' : 'Done' }}</span>
+</div>
+<div class="ms-3">
+  <button class="btn btn-sm btn-danger"  [ngClass]="{'bg-success border-success': !todo.active, 'bg-danger border-danger': todo.active}" (click)="onDelete(todo)">Delete</button>
+</div>
